@@ -1,0 +1,6 @@
+(define (problem test_problem)
+  (:domain rooms)
+  (:objects room1 room2 - room)
+  (:init (robot_at room1))
+  (:goal (robot_at room2))
+)
